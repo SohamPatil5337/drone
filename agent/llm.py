@@ -8,9 +8,16 @@ def available():
     return bool(os.getenv("GEMINI_API_KEY"))
 
 def generate(parts):
+    import time
     from google import genai
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    return client.models.generate_content(model=MODEL, contents=parts).text.strip()
+    for attempt in range(4):
+        try:
+            return client.models.generate_content(model=MODEL, contents=parts).text.strip()
+        except Exception as e:
+            if attempt == 3 or not any(c in str(e) for c in ("429", "503")):
+                raise
+            time.sleep(5 * 2 ** attempt)
 
 def caption(jpeg):
     from google.genai import types
