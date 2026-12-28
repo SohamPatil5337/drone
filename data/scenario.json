@@ -1,0 +1,138 @@
+[
+ {
+  "frame_id": 1,
+  "time": "00:01",
+  "location": "Main gate",
+  "altitude_m": 30,
+  "battery_pct": 100,
+  "description": "A person in a dark hoodie standing near the main gate"
+ },
+ {
+  "frame_id": 2,
+  "time": "00:02",
+  "location": "Main gate",
+  "altitude_m": 30,
+  "battery_pct": 98,
+  "description": "Person in a dark hoodie still standing near the main gate, looking around"
+ },
+ {
+  "frame_id": 3,
+  "time": "00:04",
+  "location": "Main gate",
+  "altitude_m": 25,
+  "battery_pct": 96,
+  "description": "Person in a dark hoodie loitering at the main gate"
+ },
+ {
+  "frame_id": 4,
+  "time": "00:06",
+  "location": "Perimeter fence",
+  "altitude_m": 25,
+  "battery_pct": 94,
+  "description": "A person climbing over the perimeter fence"
+ },
+ {
+  "frame_id": 5,
+  "time": "06:30",
+  "location": "Parking lot",
+  "altitude_m": 40,
+  "battery_pct": 92,
+  "description": "Empty parking lot, no activity"
+ },
+ {
+  "frame_id": 6,
+  "time": "09:10",
+  "location": "Main gate",
+  "altitude_m": 30,
+  "battery_pct": 90,
+  "description": "Blue Ford F150 entering through the main gate"
+ },
+ {
+  "frame_id": 7,
+  "time": "09:12",
+  "location": "Garage",
+  "altitude_m": 20,
+  "battery_pct": 88,
+  "description": "Blue Ford F150 parked at the garage"
+ },
+ {
+  "frame_id": 8,
+  "time": "10:45",
+  "location": "Main gate",
+  "altitude_m": 30,
+  "battery_pct": 86,
+  "description": "Blue Ford F150 exiting through the main gate"
+ },
+ {
+  "frame_id": 9,
+  "time": "11:20",
+  "location": "Main gate",
+  "altitude_m": 30,
+  "battery_pct": 84,
+  "description": "White delivery van entering through the main gate"
+ },
+ {
+  "frame_id": 10,
+  "time": "11:23",
+  "location": "Front door",
+  "altitude_m": 15,
+  "battery_pct": 82,
+  "description": "A delivery worker carrying a package to the front door"
+ },
+ {
+  "frame_id": 11,
+  "time": "11:29",
+  "location": "Main gate",
+  "altitude_m": 30,
+  "battery_pct": 80,
+  "description": "White delivery van exiting through the main gate"
+ },
+ {
+  "frame_id": 12,
+  "time": "12:00",
+  "location": "Main gate",
+  "altitude_m": 30,
+  "battery_pct": 78,
+  "description": "Blue Ford F150 entering through the main gate"
+ },
+ {
+  "frame_id": 13,
+  "time": "12:02",
+  "location": "Garage",
+  "altitude_m": 20,
+  "battery_pct": 76,
+  "description": "Blue Ford F150 parked at the garage"
+ },
+ {
+  "frame_id": 14,
+  "time": "14:30",
+  "location": "Back yard",
+  "altitude_m": 25,
+  "battery_pct": 74,
+  "description": "A dog running across the back yard"
+ },
+ {
+  "frame_id": 15,
+  "time": "17:40",
+  "location": "Garage",
+  "altitude_m": 15,
+  "battery_pct": 72,
+  "description": "Smoke rising from the garage roof"
+ },
+ {
+  "frame_id": 16,
+  "time": "23:50",
+  "location": "Parking lot",
+  "altitude_m": 35,
+  "battery_pct": 70,
+  "description": "A black sedan stopped in the parking lot with headlights off"
+ },
+ {
+  "frame_id": 17,
+  "time": "23:55",
+  "location": "Parking lot",
+  "altitude_m": 35,
+  "battery_pct": 68,
+  "description": "Black sedan still in the parking lot, a man walking around it"
+ }
+]
